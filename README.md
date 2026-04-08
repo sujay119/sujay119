@@ -88,7 +88,7 @@ Always open to **collaboration**, **open-source**, and projects that create **me
 
 ---
 
-### ✍️ Random Dev Quote
+### 
 <div align="center">
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
