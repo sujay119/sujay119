@@ -84,20 +84,6 @@ Always open to **collaboration**, **open-source**, and projects that create **me
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)
 
----
-
-### 📊 GitHub Stats (Live + Animated)
-
-<div align="center">
-
-<!-- Main Stats Card - Clean & Dynamic -->
-![](https://github-readme-stats.vercel.app/api?username=sujay119&theme=aura&hide_border=false&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&title_color=00D4FF&text_color=ffffff&icon_color=00D4FF)
-
-<!-- Streak Stats with Built-in SVG Animations (grabbed from DenverCoder1 fork) -->
-![](https://nirzak-streak-stats.vercel.app/?user=sujay119&theme=aura&hide_border=false&date_format=M%20j%2C%20Y&disable_animations=false)
-
-<!-- Top Languages - Compact & Animated Loading -->
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sujay119&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=12)
 
 
 ---
