@@ -99,19 +99,6 @@ Always open to **collaboration**, **open-source**, and projects that create **me
 <!-- Top Languages - Compact & Animated Loading -->
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=sujay119&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=12)
 
-</div>
-
----
-
-### 🐍 Contribution Snake Animation (Live & Auto-Updating)
-
-<div align="center">
-  <img src="https://github.com/sujay119/sujay119/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" width="100%" />
-</div>
-
-**How it works:**  
-This is a fully animated snake that eats your GitHub contribution graph every day!  
-(Grabbed from the internet’s most popular animation generator — Platane/snk)
 
 ---
 
@@ -120,19 +107,3 @@ This is a fully animated snake that eats your GitHub contribution graph every da
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
 
-</div>
-
----
-
-**🚀 Made with ❤️ & optimized for maximum visual impact**  
-- Smooth typing animation  
-- Animated streak card (SVG motion)  
-- Live-updating snake animation  
-- Clean, fast-loading stats cards  
-- Zero external dependencies beyond GitHub’s own services  
-
-**Just copy-paste the entire code above into your `README.md`!**  
-*(For the snake to animate with *your* contributions, add the free Platane/snk GitHub Action — it runs automatically every day. Takes 2 minutes.)*
-
-Ready to copy → paste → commit → push ✨  
-Your profile will look insanely premium!
